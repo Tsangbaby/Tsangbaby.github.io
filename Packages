@@ -1235,6 +1235,44 @@ Name: No Apple MobileRepair(RootHide)
 Sileodepiction: https://apt.htv123.com/sileo/185
 
 Package: dev.traurige.batterybuddy
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 544
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.batterybuddy
+Filename: debs/PP-Battery-1.0.4-Rootless.deb
+Size: 101164
+MD5sum: 12612bdb2034e462379385a482042bbd
+SHA1: b9ce893785cbfa7c1f51276517bae1272bbcfab8
+SHA256: f3ff4e6ecb79ea849e507bdedf107aea78ec0047c08ac61923be84f63df8da40
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+
+Package: dev.traurige.batterybuddy
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 544
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.batterybuddy
+Filename: debs/PP-Battery-1.0.4-RootHide.deb
+Size: 99494
+MD5sum: 78aae454c89f6ffa76f5d06f24c29c8e
+SHA1: c812e9a71185a7a8d5c253dac667c36c6a0a407e
+SHA256: fcdc3b83b70285a6a97d6cdd0d7d432aae4c92da552c2f73fd1e8c28098ff94e
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+
+Package: dev.traurige.batterybuddy
 Version: 1.3.5
 Architecture: iphoneos-arm64
 Maintainer: Traurige <hello@traurige.dev>

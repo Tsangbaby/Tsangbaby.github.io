@@ -974,6 +974,25 @@ Icon: https://tsangbaby.github.io/Icon/PP.png
 Name: PP Battery
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
 
+Package: com.tsangbaby.pp
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 576
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/PPBattery-1.0.7-RootHide.deb
+Size: 104386
+MD5sum: 4684998c37d6c06e2604acacdf6cfc9d
+SHA1: 91e35d3fc797415480d2de7b5d45f83307c65b74
+SHA256: 45d3d2c18466d75c5ef232c7b035bae5a5acb9c5a0a9876e9a6cff81d758c258
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+
 Package: com.tsangbaby.pulloverx
 Version: 2.4.3
 Architecture: iphoneos-arm64

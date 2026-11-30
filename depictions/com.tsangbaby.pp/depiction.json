@@ -62,6 +62,17 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.0.7",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 尝试适配iOS17系统，目前iOS17控制中心不生效。（没有iOS17系统的设备，暂时没法测试定位，将就用吧）",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.0.0",
           "useBoldText": true,
           "useBottomMargin": false

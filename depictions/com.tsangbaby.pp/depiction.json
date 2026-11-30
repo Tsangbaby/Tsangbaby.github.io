@@ -68,7 +68,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 修复iOS17控制中心pp电池图标不生效的问题。",
+          "markdown": "- 修复iOS17控制中心pp电池图标不生效的问题。（记得关闭系统电池百分比才能生效）",
           "useRawFormat": false
         },
         {

@@ -937,44 +937,6 @@ Icon: https://repo.anthopak.dev/assets/com.anthopak.pancake-rootless/icon.png
 Name: PanCake (Rootless) 汉化版
 
 Package: com.tsangbaby.pp
-Version: 1.0.5
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 544
-Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
-Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
-Filename: debs/PPBattery-1.0.5-Rootless.deb
-Size: 101334
-MD5sum: 37b91f73d156d5eb04b27e3ec5720369
-SHA1: 5a469602e46d9a21c75ec646ef4d8403ba4d3fb8
-SHA256: 48f51d1e1509919d9c02154cd5c162123906b7dedfa85cd9198abe07102c72b5
-Section: Tweaks
-Description: Beautiful battery but pp.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/PP.png
-Name: PP Battery
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
-
-Package: com.tsangbaby.pp
-Version: 1.0.5
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Installed-Size: 544
-Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
-Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
-Filename: debs/PPBattery-1.0.5-RootHide.deb
-Size: 99774
-MD5sum: 685574a2569f79ee0471e20b8bc198ab
-SHA1: 7565ee9c9284546717d5f59ff57ec8223ae4f1f7
-SHA256: 22aed659cc3282b621e741da1de6beef202d84153ef70ca1a75b584d69cd90f1
-Section: Tweaks
-Description: Beautiful battery but pp.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/PP.png
-Name: PP Battery
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
-
-Package: com.tsangbaby.pp
 Version: 1.0.7
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
@@ -986,6 +948,44 @@ Size: 104386
 MD5sum: 4684998c37d6c06e2604acacdf6cfc9d
 SHA1: 91e35d3fc797415480d2de7b5d45f83307c65b74
 SHA256: 45d3d2c18466d75c5ef232c7b035bae5a5acb9c5a0a9876e9a6cff81d758c258
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+
+Package: com.tsangbaby.pp
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 552
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/PPBattery-1.1.1-RootHide.deb
+Size: 99958
+MD5sum: 4d148c8fd747b3f389d69c9d590e0029
+SHA1: 0b8d4296ac481afcf4d54fe11a1d98767812a646
+SHA256: 8576e6fd82e2573b59b2c99908e0b380909fb2df24811c8ace5d6d6768e9344d
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+
+Package: com.tsangbaby.pp
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 552
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: debs/PPBattery-1.1.1-Rootless.deb
+Size: 101554
+MD5sum: b7af1ef93e67317916424c4f1c6a29b3
+SHA1: faf3b41296ed2f5da9021b046b1f0d5c1f353989
+SHA256: bd3a08495ed9912a432f822a285b2843e270794965fa5c50decd02d8accbc592
 Section: Tweaks
 Description: Beautiful battery but pp.
 Author: Tsangbaby

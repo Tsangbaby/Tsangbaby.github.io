@@ -70,6 +70,17 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "0.9.6",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增「搜索应用」；\n\n- 性能优化：气泡复用、手势过程更轻、图标在后台渲染。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "0.8.3",
           "useBoldText": true,
           "useBottomMargin": false

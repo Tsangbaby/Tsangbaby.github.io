@@ -763,16 +763,16 @@ Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 Name: CopyLite
 
 Package: com.tsangbaby.galaxy
-Version: 0.5.3
+Version: 0.9.6
 Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
-Installed-Size: 2852
+Installed-Size: 3260
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.5.3_iphoneos-arm64.deb
-Size: 620174
-MD5sum: 44c88752c197c503cb6cdf39c266b6ee
-SHA1: 62528c0a6e1512f6988386cef5f08c88f9470de4
-SHA256: 61c70600eced5f86a679a4ba9b8fa4f956f7e0591db9815f2760451fa180fc06
+Filename: debs/com.tsangbaby.galaxy_0.9.6_iphoneos-arm64.deb
+Size: 721670
+MD5sum: 06abf7f30d9da8db3fcc33a62060adff
+SHA1: 74670fbf514cbaa985784cd88742d4e41e22d70f
+SHA256: 8c5c801f35d93c9fdade7a73a185ee4d69e4b29a8f74eb5e0eea49fc1309ed3b
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -781,106 +781,16 @@ Name: Galaxy
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
-Version: 0.5.3
+Version: 0.9.6
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 2852
+Installed-Size: 3260
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.5.3_iphoneos-arm64e.deb
-Size: 620288
-MD5sum: 2f39510b16f8f041163b0c37a6c99f3a
-SHA1: 5d566013372b74bd7fa40d2d79018d84d50a5368
-SHA256: 58ad9b06a25f175f956329c95cbb6df0f7a98263f0c7cb1e143efebc3b8840c6
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 0.6.4
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Installed-Size: 2960
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.6.4_iphoneos-arm64e.deb
-Size: 656642
-MD5sum: 4847a18779414e198ed43743d84d8bd0
-SHA1: f95e587789c16169dd6a38698652f00fb6b5c378
-SHA256: ffdf3bde0a85fc7a8bbd4ba08997b532bab189eeee0c42fa7322ef7db321d4d9
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 0.7.4
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 3024
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.7.4_iphoneos-arm64.deb
-Size: 671502
-MD5sum: 36cbcc3ccec61f2f15c19aa6e5bc2c15
-SHA1: 741ec168e43e2df9b8be4c012e818b82247221a1
-SHA256: 7ab752c02f3ebe0f08c6fd1b20f4de2e5fc9b52c927467ae8c02dde81c44b213
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 0.7.4
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Installed-Size: 3024
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.7.4_iphoneos-arm64e.deb
-Size: 671130
-MD5sum: 3d0385bfe28332bb01a2c43cfe2e6ded
-SHA1: 5fab7be8bab65aec2b6378ef74fa46dcf8ee085a
-SHA256: d77b5b566ebc09d5e1393f115203360fe2dc3f4cbfd0fe4cb97138aee491978c
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 0.8.3
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Installed-Size: 3024
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.8.3_iphoneos-arm64e.deb
-Size: 674064
-MD5sum: b6962338bfa3432800465efc8e2b1890
-SHA1: a434e47de03905712bbebff09f900be4a79a1bb9
-SHA256: 90f6e4f710fa491881157f24730326ee129e0ff7bf7952288b2b3e02263c1f9c
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 0.8.3
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 3024
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.8.3_iphoneos-arm64.deb
-Size: 672862
-MD5sum: 73e8902363681505e9fd3fdad1dc55ad
-SHA1: e86b6d5ac3f3a0757cde21d71319904a9468d585
-SHA256: ea4627093c4e12a5c65b6725c572e8a56426cf6c5ca3f916264c533f3c48dc78
+Filename: debs/com.tsangbaby.galaxy_0.9.6_iphoneos-arm64e.deb
+Size: 721418
+MD5sum: b8487691f8df0d00d1e0ed54db95e830
+SHA1: b2afd4e2d68741481eff7bfaeae2fd77f3c09085
+SHA256: 2caff4e0e7ec752f40d6dc0740a5b8e0776986c0158dfe8b538b415bef381f94
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby

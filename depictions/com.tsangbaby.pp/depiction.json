@@ -62,13 +62,24 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.1.7",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 优化截图时隐藏，覆盖截图仅复制。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.1.6",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 新增录制视频时隐藏（恢复系统默认图标）和充电时动态效果",
+          "markdown": "- 新增录制视频时隐藏（恢复系统默认图标）和充电时动态效果。",
           "useRawFormat": false
         },
         {

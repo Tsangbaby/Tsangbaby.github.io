@@ -1184,6 +1184,39 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/StatusBarSpeed.png
 Name: StatusBarSpeed
 
+Package: com.tsangbaby.stayput
+Version: 0.2.1
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 428
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.tsangbaby.stayput_0.2.1_iphoneos-arm64e.deb
+Size: 35412
+MD5sum: 8571be7da65eceb84881ca425e6f48a8
+SHA1: 81e52526c1bb7bdd2b3ff09081ddaedc59515e4a
+SHA256: 34a74b7995022b1ef490e3db362dd11b9a2702027675902210792ddb832451fa
+Section: Tweaks
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Author: Tsangbaby
+Name: StayPut
+
+Package: com.tsangbaby.stayput
+Version: 0.2.1
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 428
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.tsangbaby.stayput_0.2.1_iphoneos-arm64.deb
+Size: 35544
+MD5sum: f17b23aa368c1c9b53435036aa106c76
+SHA1: 5246def52fe1f2e5399280580dd89c65ed927dde
+SHA256: 20f3ddb59474c71cf20e0211f03eddcf40da798f1e296a7febb939e5fb977035
+Section: Tweaks
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Author: Tsangbaby
+Name: StayPut
+
 Package: com.tsangbaby.storeid
 Version: 0.3.2
 Architecture: iphoneos-arm64e

@@ -1117,33 +1117,33 @@ Name: Random Icon Flip
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
 
 Package: com.tsangbaby.reynarddefault
-Version: 0.1.1
-Architecture: iphoneos-arm64e
+Version: 0.1.2
+Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
-Installed-Size: 204
-Pre-Depends: rootless-compat(>= 0.9)
+Installed-Size: 172
 Depends: mobilesubstrate
-Filename: debs/com.tsangbaby.reynarddefault_0.1.1_iphoneos-arm64e.deb
-Size: 6338
-MD5sum: 6dae368448d71ff74961df9a8e86d56c
-SHA1: 33a24ab28e618746a2bb25201e17cb9e00440bd9
-SHA256: bc6e6411b659820f2f4e0cfc9ef8cb8c5eb3e8c85c3d52d384580a02bbdaac0f
+Filename: debs/com.tsangbaby.reynarddefault_0.1.2_iphoneos-arm64.deb
+Size: 6820
+MD5sum: dc99d67ef20d982087d6c2452e713cb0
+SHA1: 4ff7fe92ba20c040a0200f2c1c3a7173199f0353
+SHA256: 362e3db91d48a1cfbcd282bad97146c6b97002f795bd5c947f37827e02a2edbf
 Section: Tweaks
 Description: Open web links in Reynard instead of Safari
 Author: Tsangbaby
 Name: ReynardDefault
 
 Package: com.tsangbaby.reynarddefault
-Version: 0.1.1
-Architecture: iphoneos-arm64
+Version: 0.1.2
+Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 204
+Installed-Size: 172
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
-Filename: debs/com.tsangbaby.reynarddefault_0.1.1_iphoneos-arm64.deb
-Size: 6376
-MD5sum: 249acbf0eb7a7fe15071fc02ff4ef6d8
-SHA1: bf22bf2eda8acc0bc593892b91f446f78fde42ff
-SHA256: 6f1316a93df02f1b7be7432c64c08b9c2037e5dcace13191dcfdff044d6559ab
+Filename: debs/com.tsangbaby.reynarddefault_0.1.2_iphoneos-arm64e 2.deb
+Size: 6808
+MD5sum: 82b62ee3a2918700279d991847f7a14f
+SHA1: 09975d51b02de2c405f70ad9ddf11234ba162e68
+SHA256: f8dc8602caab36c9ecb0e6ff4155afb90e8de6c209863d0e0d51e3a5736bce39
 Section: Tweaks
 Description: Open web links in Reynard instead of Safari
 Author: Tsangbaby

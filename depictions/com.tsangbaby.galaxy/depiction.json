@@ -68,6 +68,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+{
+          "class": "DepictionSubheaderView",
+          "title": "0.9.17",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复了一些bug。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.9.15",

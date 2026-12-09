@@ -1251,6 +1251,22 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/StoreID.png
 Name: StoreID
 
+Package: com.tsangbaby.swifgramnoupdate
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.tsangbaby.swifgramnoupdate_1.0.1_iphoneos-arm64e.deb
+Size: 3996
+MD5sum: 0b5918d87dbcd5ce530cb6d24f23cd5b
+SHA1: 938eba80b0608ac5c3204635de8241a33dfb70eb
+SHA256: 78d786e793ffdd771ad23e40b1dd22ba2a06fbbcceacbbc7e3da75861214108f
+Section: Tweaks
+Description: Remove the "Update Swiftgram" announcement card from the Swiftgram chat list (tested target: Swiftgram 12.2.3)
+Author: Tsangbaby
+Name: SwiftgramNoUpdate
+
 Package: com.vita.wchook
 Version: 1.0-2
 Architecture: iphoneos-arm64

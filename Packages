@@ -1273,16 +1273,16 @@ Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Depends: mobilesubstrate
 Filename: debs/com.tsangbaby.tgglassoff_1.0.9_iphoneos-arm64e.deb
-Size: 23380
-MD5sum: d3d185ccc01f7e490280bcad46fcc7ef
-SHA1: a1254a428dd26c11a6d9905142ccfe24c1cbb831
-SHA256: fdceb0bbf7219f57ce34926dda8c2668e61bf2fc450f38bb351b3a5e22dbc187
+Size: 23404
+MD5sum: bddc65ad19b6c2d334c01c346dbaec45
+SHA1: 919b1b4408f02f35ec65d4bc0c23e344f627306f
+SHA256: 9bcad10642a12d86100cc43da4f7de466230e139bdad2ca7397615f49e424a6a
 Section: Tweaks
 Description: 关掉 Telegram / Swiftgram 液态玻璃实时模糊，找回 12.2.3 的流畅；Swiftgram 可选去广告。
  - 标签栏、输入栏、按钮、菜单的玻璃改为跟随主题的静态底色
  - 列表上下边缘的渐变模糊一并关闭
- - 三指双击任意处：开关、帧率显示、诊断信息
- - 适配 iOS 15–25（LegacyGlassView 路径），仅供本人学习交流使用
+ - 摇一摇：开关、帧率显示、复制状态
+ - 适配 iOS 15–26（LegacyGlassView 路径），仅供本人学习交流使用
 Author: Tsangbaby
 Name: TGGlassOff
 

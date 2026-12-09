@@ -728,17 +728,17 @@ Icon: https://tsangbaby.github.io/Icon/Arc-X.png
 Name: Arc-X
 
 Package: com.tsangbaby.autoscroll
-Version: 0.0.1
+Version: 0.0.5
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 56
+Installed-Size: 76
 Depends: mobilesubstrate
-Filename: debs/AutoScroll-0.0.1-roothide.deb
-Size: 2590
-MD5sum: 41740244260e665e939336b264dd93c1
-SHA1: 967c6e7ef71ae5f46287cc02fbc30c04ecb81e5f
-SHA256: cfb4588257119629e7ddab3dd9882a4472b76361b087ae9b171f74f31dd6b6db
-Description: AutoScroll scroll behavior tweak for RootHide.
+Filename: debs/com.tsangbaby.autoscroll_0.0.5_iphoneos-arm64e.deb
+Size: 9746
+MD5sum: 58bf254ca0434447e641339e9e37b1d2
+SHA1: 6c47720417c4f5f59210e1a22bcbd586f061a7fb
+SHA256: e156397feceabc4860680fed2cbf5546ced7f7a84933a02873676cfc82ebabc7
+Description: AutoScroll scroll behavior tweak for RootHide (UIScrollView + Telegram/Swiftgram CoreList).
 Author: Tsangbaby
 Name: AutoScroll
 

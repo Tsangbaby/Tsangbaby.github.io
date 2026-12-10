@@ -1166,17 +1166,17 @@ Author: Tsangbaby
 Name: SpringAnimation
 
 Package: com.tsangbaby.springdance
-Version: 2.3.0
+Version: 2.4.0
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/SpringDance_2.3.0_roothide.deb
-Size: 110116
-MD5sum: 515a7974cdcaeb93cc864867c628a3ff
-SHA1: 3ee8989472e36e139274700c41ac42d08505b623
-SHA256: 60bfdcc77aef4a0ed6f6f6ad97b3c576de1c53819857ae6ad96f81e9f81ba9e5
+Filename: debs/SpringDance_2.4.0_roothide.deb
+Size: 114308
+MD5sum: be7ce8ad7ff4ac1765f044b5e8958b81
+SHA1: dc61b9cde0fe65ddde3eb2b079333a5663110aeb
+SHA256: afd86af1ea5ae910f7fa758844e15f3b915dab96afbce2f33fd497e6dfdd6b6e
 Section: Tweaks
-Description: 主屏蹦迪：让主屏图标站起来跳舞、打篮球。
+Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和电臀舞。
  主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
 Author: Tsangbaby
 Name: SpringDance

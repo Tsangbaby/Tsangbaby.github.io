@@ -768,11 +768,11 @@ Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
 Installed-Size: 3192
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/Galaxy_1.1.0_Rootless_fix8.deb
-Size: 773250
-MD5sum: 1fc1a7576be241f47fd7f089a36f691c
-SHA1: 7efd26cf409974bda3028002912d0c744fbc0039
-SHA256: e4da7ca5d4f2dec841ebeba98460fa046cf41f91a1881feedf84d67d7d612349
+Filename: debs/Galaxy_1.1.0_Rootless_fix9.deb
+Size: 772278
+MD5sum: cd1ad998a027ba265f1a8162b1737bb4
+SHA1: 01ea3f1be94f6900f10cb7873846f4d630a4055f
+SHA256: fef9db237689f6ef02b1b2b36b107bc406403475f62f50a8ff4a86d9e2ff80f1
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -786,11 +786,11 @@ Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Installed-Size: 3192
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/Galaxy_1.1.0_RootHide_fix8.deb
-Size: 772898
-MD5sum: bab6eb889d7f4c4e15a1c512bfef5e60
-SHA1: 5341acacc1a3d174999ca0ec522a551d155130d9
-SHA256: ed62297b9e4e12a8d013602999a9682c2e2956ea8bdf28a5f9b9094cf67f9710
+Filename: debs/Galaxy_1.1.0_RootHide_fix9.deb
+Size: 773128
+MD5sum: f7f1f2b6685190981da465cbb9a0f9f8
+SHA1: 68dbd2e358faddbb505f270fa06ab2c425aa3f40
+SHA256: e07c1b03dfc6082f2aca1646d1030591392c4bdc4f337ecf71be2a773e5190e9
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby

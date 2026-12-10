@@ -762,42 +762,6 @@ Author: Tsangbaby
 Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 Name: CopyLite
 
-Package: com.tsangbaby.galaxy
-Version: 0.9.17
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Installed-Size: 3072
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.9.17_iphoneos-arm64e.deb
-Size: 742608
-MD5sum: fa8ef62195fc7098ce8aa672e6ef3835
-SHA1: 75c1bea84407b919b585bbbabde0dd293a524464
-SHA256: 7f91aa900d9d803160019321bf53d033024146a3fcdc2a2cfd090c05928e9c0c
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 0.9.17
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 3072
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_0.9.17_iphoneos-arm64.deb
-Size: 742622
-MD5sum: d3ff04fe9df6fca302057734bedfba11
-SHA1: cf8311a5efe62b198b434057c58cd6caafe72f12
-SHA256: bf71804ae4be51bc635761c81c6203ac95ec12c9cb02458cd0ef22a8aaf5d6ec
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
 Package: com.tsangbaby.kbrc
 Version: 1.0.3
 Architecture: iphoneos-arm64e
@@ -1508,46 +1472,6 @@ Section: Netskao-Tweaks
 Description: 微信净化，还原聊天本质，干净的微信给你，仅支持8.0.29及以上版本，设置位于微信-设置
 Author: Netskao
 Name: 微信净化-Rootless
-
-Package: org.coolstar.libhooker
-Version: 1.6.9-35
-Architecture: iphoneos-arm64e
-Maintainer: Doimty
-Installed-Size: 648
-Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
-Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
-Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
-Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
-Filename: debs/org.coolstar.libhooker_1.6.9-35_iphoneos-arm64e.deb
-Size: 54702
-MD5sum: 9e52215f8b0c9381c64f26182408e45d
-SHA1: e4259e78cc85bed880adf5fa83f0f4309af7200d
-SHA256: a1dc9cb6eafac6c080567359a7066b24e2281b153b5a4813f8da93457f47401e
-Section: Tweak Injection
-Priority: optional
-Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
-Author: CoolStar (libhooker), Doimty (roothide port)
-Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
-Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
-Name: libhooker
-
-Package: org.coolstar.libhooker-configurator
-Version: 1.5.2
-Architecture: iphoneos-arm64e
-Maintainer: Doimty
-Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
-Filename: debs/org.coolstar.libhooker-configurator_1.5.2_iphoneos-arm64e.deb
-Size: 299568
-MD5sum: d7b433dad6d04fa15676530da6afe650
-SHA1: ab6ef1b57f0d2fbf648946e0c7f02909d5a8075f
-SHA256: ae6a04f236c15514dea2a49edab2a043156b267c241912b219310985da48d05f
-Section: Tweaks
-Priority: optional
-Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
- This product includes software developed by CoolStar.
- Licensed for the Procursus bootstrap only.
-Author: CoolStar (libhooker Configurator), Doimty (roothide port)
-Name: libhooker Configurator
 
 Package: ws.hbang.common
 Version: 2.0

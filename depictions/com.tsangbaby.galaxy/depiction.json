@@ -68,7 +68,18 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
-{
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 正式版更新，建议旧版用户升级最新版，UI、代码与性能进一步优化，删除冗余无效残留的部份代码。",
+          "useRawFormat": false
+        },
+        {
           "class": "DepictionSubheaderView",
           "title": "0.9.17",
           "useBoldText": true,

@@ -799,20 +799,20 @@ Name: Galaxy
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.kbrc
-Version: 1.3.0
+Version: 1.3.13
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 204
+Installed-Size: 208
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.tsangbaby.kbrc_1.3.0_iphoneos-arm64e.deb
-Size: 16790
-MD5sum: c224af3ddf33948cbc05b9a70f0a5f36
-SHA1: 276d519520ae87904b781615643657cb01999b15
-SHA256: 8e48d43f30ea7c5f9c4c6dbad11d4fbf1cbd4fab65a37df4202bad3142da3146
+Filename: debs/com.tsangbaby.kbrc_1.3.13_iphoneos-arm64e.deb
+Size: 22390
+MD5sum: 553e4f117b03fafe7a4c943a4ea1745b
+SHA1: e68d67a9c80fe62aa2ce92ea78ca94a4a2aed52f
+SHA256: 139b1af4bb2373f76ecee232726d2164af508b5a0b63485fa1e2ec1f9efd6241
 Section: Tweaks
 Description: 调整系统键盘按键圆角与键盘面板顶部圆角，并为键盘背景加入磨砂玻璃质感。需要 iOS 15 或更高版本。
 Author: Tsangbaby
-Name: 系统键盘圆角
+Name: GlassBoard
 
 Package: com.tsangbaby.lecard.wuyu
 Version: 991.1.10

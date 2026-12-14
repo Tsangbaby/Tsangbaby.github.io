@@ -778,16 +778,16 @@ Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 Name: CopyLite
 
 Package: com.tsangbaby.galaxy
-Version: 1.1.0
-Architecture: iphoneos-arm64
+Version: 1.2.0
+Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 3192
+Installed-Size: 3212
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/Galaxy_1.1.0_Rootless_fix9.deb
-Size: 772278
-MD5sum: cd1ad998a027ba265f1a8162b1737bb4
-SHA1: 01ea3f1be94f6900f10cb7873846f4d630a4055f
-SHA256: fef9db237689f6ef02b1b2b36b107bc406403475f62f50a8ff4a86d9e2ff80f1
+Filename: debs/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64e.deb
+Size: 796746
+MD5sum: 9545d5c27c3ddf8aa01135113e061aee
+SHA1: 0cc46492e9c68ff646c5c03d7b22a037ba280e1b
+SHA256: 34afc9c3422df23fc73933b076ae45303ed95dac4afb9bed756c445b1ec565e4
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -796,16 +796,16 @@ Name: Galaxy
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
-Version: 1.1.0
-Architecture: iphoneos-arm64e
+Version: 1.2.0
+Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
-Installed-Size: 3192
+Installed-Size: 3212
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/Galaxy_1.1.0_RootHide_fix9.deb
-Size: 773128
-MD5sum: f7f1f2b6685190981da465cbb9a0f9f8
-SHA1: 68dbd2e358faddbb505f270fa06ab2c425aa3f40
-SHA256: e07c1b03dfc6082f2aca1646d1030591392c4bdc4f337ecf71be2a773e5190e9
+Filename: debs/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64.deb
+Size: 796810
+MD5sum: 3d0d5deb5642f71d20a9203d3c99efc2
+SHA1: 3fabaeaca706387c967aa1492f1c24ea89a42c42
+SHA256: 73062759dab001f2f6579e1b72de7faad6f11ac181cd9e005b9234fc4d79c261
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby

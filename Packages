@@ -1,20 +1,18 @@
-Package: cn.zqbb.ccatop
-Version: 2.3
-Architecture: iphoneos-arm64e
-Maintainer: SXX, Domo
-Installed-Size: 840
-Conflicts: ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
-Filename: debs/cn.zqbb.ccatop_2.3_iphoneos-arm64e.deb
-Size: 183270
-MD5sum: e6f12e52eca255163c501ee58796ff40
-SHA1: 485a4a10529bba9c16e330b7ee095ece62b0ce25
-SHA256: 3b09b9311f853e601134699eb0ec94bc729eae22f8b3f310105ba52631265f98
-Section: Utilities
-Description: Process Viewer for iOS GUI, updated for iOS 13 by SXX.
-Author: Domo, SXX
-Icon: https://apt.002599.xyz/web/icon/cn.zqbb.ccatop.png
-Name: CocoaTop
-Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.ccatop
+Package: com.25mao.wcplugins.rootless
+Version: 1.0.11
+Architecture: iphoneos-arm64
+Maintainer: developer
+Installed-Size: 276
+Depends: ellekit (>= 1.0)
+Filename: debs/插件管理_1.0.11_无根.deb
+Size: 56626
+MD5sum: ba5979a58784c8266b44801adb132794
+SHA1: 61848444b264391ff26874db3b1e22f95e956d51
+SHA256: ac4cb71b2cbbbf869eca550778b55f05276c793b4c43dfa1721d9ff6b2347d49
+Section: Tweaks
+Description: 微信插件管理器：接管原生插件页，提供插件注册/列表/开关
+Author: developer
+Name: 微信插件管理-Rootless
 
 Package: com.82flex.unseen
 Version: 0.0.2
@@ -418,6 +416,23 @@ Section: Tweaks
 Description: enable screen recorder always work even on lock screen
 Author: Muirey03 & lclrc
 Name: RecordAnywhere
+
+Package: com.m4fn3.k2gecamen
+Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: mafu
+Installed-Size: 18068
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/com.m4fn3.k2gecamen_1.1.3_iphoneos-arm64e.deb
+Size: 3523480
+MD5sum: 70d55ae4d6f5d62184b600a183095bc1
+SHA1: 4b6df3479ba11cffd6a525fd82c9e21362e43481
+SHA256: 24f6d438326fedfc828993830080bc4b3d8ea5c339dbfd9fac046dcaf33155b3
+Section: Tweaks
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Author: mafu
+Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
+Name: K2gecamen
 
 Package: com.netskao.injectipa
 Version: 1.5-5
@@ -949,94 +964,6 @@ Name: PullOver X
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
 
 Package: com.tsangbaby.pulloverx
-Version: 2.5.0
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Filename: debs/com.tsangbaby.pulloverx_2.5.0_iphoneos-arm64.deb
-Size: 692728
-MD5sum: b969f2eb4ec32858df7eef9f634c1e27
-SHA1: aa14d38b228b573af10bfdba1fa241903cb8ae60
-SHA256: 8d2b6f2ae4226c2a3190d1eb37c41e8ff74447b43a577840c127ccba60339e43
-Section: Tweaks
-Priority: optional
-Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
-Author: Tsangbaby
-Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
-Dev: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
-Name: PullOver X
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.5.0
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Filename: debs/com.tsangbaby.pulloverx_2.5.0_iphoneos-arm64e.deb
-Size: 691380
-MD5sum: f35e881457a419464788c5fafb30a865
-SHA1: 021d99a8b159717887eabb297726c59ef80e2b98
-SHA256: 26e353c7c8b784383b3551517f6e5f29c52d493624db08530178097a2ad634e5
-Section: Tweaks
-Priority: optional
-Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
-Author: Tsangbaby
-Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
-Dev: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
-Name: PullOver X
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.5.6
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Filename: debs/com.tsangbaby.pulloverx_2.5.6_iphoneos-arm64e.deb
-Size: 737692
-MD5sum: af79e56b2e62136dc71ab12135e6b37e
-SHA1: 5c8be99dff7fd4fe6e867ada38cd4f4fb0ec7f16
-SHA256: eef9e9dc41f7ed74b28022d8d7ba9be54a2e5f0beaffef4d3fe1dfb46e5fc804
-Section: Tweaks
-Priority: optional
-Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
-Author: Tsangbaby
-Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
-Dev: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
-Name: PullOver X
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.5.6
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Filename: debs/com.tsangbaby.pulloverx_2.5.6_iphoneos-arm64.deb
-Size: 739380
-MD5sum: 692af4c7ff2ec08fa28d0461ecfaf424
-SHA1: 057e13c2d2c96866c19db0536065f9a3800c19a7
-SHA256: c27dcdf7c405e2873621a7e2cb2848a5b6e6f7e6574c2e4b9ec8c0a6d767f3ff
-Section: Tweaks
-Priority: optional
-Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
-Author: Tsangbaby
-Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
-Dev: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
-Name: PullOver X
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
-
-Package: com.tsangbaby.pulloverx
 Version: 2.5.8
 Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
@@ -1143,6 +1070,26 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/RandomIconFlip.png
 Name: Random Icon Flip
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
+
+Package: com.tsangbaby.recorddot
+Version: 0.3.5
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 672
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nightwind.recorddot
+Replaces: com.nightwind.recorddot
+Provides: com.nightwind.recorddot
+Filename: debs/com.tsangbaby.recorddot_0.3.5_iphoneos-arm64e.deb
+Size: 249192
+MD5sum: 9dcdc59e290f4b95acac36c59866af30
+SHA1: 7c0dc66b5e2bf9aa0d568a801e30b6df4dc90389
+SHA256: 314861096b897288de55a1ef55e93814e00cc8943f9c195b1108f4c354c13e11
+Section: Tweaks
+Description: Make your screen recording pill a dot.
+Author: Tsangbaby
+Icon: https://github.com/Tsangbaby/RecordDot/blob/main/recorddotprefs/Resources/icon@3.png?raw=true
+Name: RecordDot
 
 Package: com.tsangbaby.reynarddefault
 Version: 0.1.2

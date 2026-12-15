@@ -778,16 +778,16 @@ Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 Name: CopyLite
 
 Package: com.tsangbaby.galaxy
-Version: 1.2.0
+Version: 1.2.3
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 3212
+Installed-Size: 3228
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64e.deb
-Size: 796746
-MD5sum: 9545d5c27c3ddf8aa01135113e061aee
-SHA1: 0cc46492e9c68ff646c5c03d7b22a037ba280e1b
-SHA256: 34afc9c3422df23fc73933b076ae45303ed95dac4afb9bed756c445b1ec565e4
+Filename: debs/com.tsangbaby.galaxy_1.2.3_iphoneos-arm64e.deb
+Size: 803364
+MD5sum: 7b7cc88c8b0b3e12cad8e44f6f2c1673
+SHA1: fc3e027cfa1463aee18e49005125b4fcdc5a11e6
+SHA256: 259dbda4eee8b43a9da7406f2003c15d4e98a3f4bd3101d97a9b493496360973
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -796,16 +796,16 @@ Name: Galaxy
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
-Version: 1.2.0
+Version: 1.2.3
 Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
-Installed-Size: 3212
+Installed-Size: 3228
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64.deb
-Size: 796810
-MD5sum: 3d0d5deb5642f71d20a9203d3c99efc2
-SHA1: 3fabaeaca706387c967aa1492f1c24ea89a42c42
-SHA256: 73062759dab001f2f6579e1b72de7faad6f11ac181cd9e005b9234fc4d79c261
+Filename: debs/com.tsangbaby.galaxy_1.2.3_iphoneos-arm64.deb
+Size: 803370
+MD5sum: f5a19594391c9e1c57f77233d3a3b862
+SHA1: 90e2f4025f7d593b7db54ab5fb282b0f53433435
+SHA256: 3298c2439415f9d5924c1968bcf844c6a4978cd8c382a4e4f88f9efa1caeb68b
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -918,50 +918,6 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/PP.png
 Name: PP Battery
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.4.3
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Filename: debs/com.tsangbaby.pulloverx_2.4.3_iphoneos-arm64.deb
-Size: 680480
-MD5sum: 7e3c328fc0aa430476043ee5fa9e961d
-SHA1: 108df9cd856a6579d31f73a24a53e2a332018cc4
-SHA256: 18e10513934b3ab83db2c4748477a9c9ef5a182edbc11d46a7423498d831437e
-Section: Tweaks
-Priority: optional
-Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
-Author: Tsangbaby
-Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
-Dev: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
-Name: PullOver X
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
-
-Package: com.tsangbaby.pulloverx
-Version: 2.4.3
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
-Filename: debs/com.tsangbaby.pulloverx_2.4.3_iphoneos-arm64e.deb
-Size: 678864
-MD5sum: 40472da082e8ded6888dd2baf13dd7f3
-SHA1: 7e4aef85197e091d0db5830899a06a9c234f2c79
-SHA256: 3f51593e3af13b7fbd15a1474d7ed03f0c6418727354e5c8f44e1bc3d0f9b1ba
-Section: Tweaks
-Priority: optional
-Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
-Author: Tsangbaby
-Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
-Dev: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
-Name: PullOver X
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
 
 Package: com.tsangbaby.pulloverx
 Version: 2.5.8

@@ -882,20 +882,22 @@ Author: Crassna
 Name: AppLecard Special
 
 Package: com.tsangbaby.merrychristmas
-Version: 0.2.1
+Version: 0.3.0
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.tsangbaby.merrychristmas_0.2.1_iphoneos-arm64e.deb
-Size: 83344
-MD5sum: 3fa9a1341a800a2aa7e1a127d5767d75
-SHA1: 82c53a4fe29480859c60dabfa527036bd6add19b
-SHA256: ecb4d192bbd541141ce76cc6e6191ad9f2142ae90046fa992cc20abc88c584ce
+Filename: debs/com.tsangbaby.merrychristmas_0.3.0_iphoneos-arm64e.deb
+Size: 88892
+MD5sum: 81842acfd25822791c63fce7bb60ac6d
+SHA1: dcbe669ffb8a697e0c6954b7e3711360cc328771
+SHA256: cf6fea293cb49b766cbb489cd46e403e13c98da9149913410cd850e6057f22a1
 Section: Tweaks
 Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
  主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
 Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
 Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
 
 Package: com.tsangbaby.ntfy
 Version: 1.0.5

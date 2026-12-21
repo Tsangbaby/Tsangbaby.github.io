@@ -41,6 +41,70 @@
         },
         {
           "class": "DepictionHeaderView",
+          "title": "简介",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "主屏上的 App 图标飞起，拼成一棵会缓缓自转的 3D 圣诞树。树顶星光闪耀，彩灯明灭，闪粉随树旋转，雪花飘落，夜空偶有烟花。当前页、Dock 与其他页面的 App 都会加入，停止后一切原样复位。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用方法",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 主屏空白处**双指长按**：点亮圣诞树\n- 播放中**单击**任意处：停止并复位\n- 播放中**长按**：打开设置面板",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "设置",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "图标数量、自转速度、彩灯多少，以及飘雪、烟花、壁纸压暗开关，全部即时生效，无需注销。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
           "title": "详情",
           "useBoldText": true,
           "useBottomMargin": false
@@ -51,8 +115,23 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "iOS 15 +",
-          "title": "支持系统"
+          "title": "版本",
+          "text": "0.3.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "开发者",
+          "text": "Tsangbaby"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 15 +"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "RootHide"
         }
       ]
     },

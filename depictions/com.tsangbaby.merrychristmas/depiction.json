@@ -25,6 +25,10 @@
             {
               "accessibilityText": "图 2",
               "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/2.png"
+            },
+            {
+              "accessibilityText": "图 3",
+              "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/3.png"
             }
           ]
         },
@@ -139,6 +143,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.5.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增造型烟花：圣诞老人头像、雪橇与麋鹿随机绽放；\n\n- 新增背景音乐：音乐盒版 Merry Christmas；\n\n- 新增互动：手指左右拨动转树（带惯性），左右倾斜或晃动手机也能转。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.3.0",

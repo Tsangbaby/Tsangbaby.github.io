@@ -900,15 +900,15 @@ Name: MerryChristmas
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
 
 Package: com.tsangbaby.merrychristmas
-Version: 0.5.1
-Architecture: iphoneos-arm64e
+Version: 0.6.0
+Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.tsangbaby.merrychristmas_0.5.1_iphoneos-arm64e.deb
-Size: 111980
-MD5sum: 247967f2eaccb3a8316fc7f9b6461266
-SHA1: 2effa3b3e1aa76cefc04c6e3fd074bfe8cc8833e
-SHA256: c6e91e0b3e4407b9e76ada4050fd8ffd47da995eb09b2dc393bd16c56c20f271
+Filename: debs/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64.deb
+Size: 175608
+MD5sum: 2a0b602a8493ed762acb59d5fdce564f
+SHA1: 83c2302017551e4be4169ab8bb2a816a21b30f07
+SHA256: 5a5272fb57c9975cb1805a458a401dc8cd371afe820f2044f1d00dcd7c1cf939
 Section: Tweaks
 Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
  主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
@@ -918,15 +918,15 @@ Name: MerryChristmas
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
 
 Package: com.tsangbaby.merrychristmas
-Version: 0.5.1
-Architecture: iphoneos-arm64
+Version: 0.6.0
+Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.tsangbaby.merrychristmas_0.5.1_iphoneos-arm64.deb
-Size: 174832
-MD5sum: 707150fd0c39b6abbd9e3bfc7e012570
-SHA1: a7ff8563d9e0f299516e25616f5a5fc8980a9d6e
-SHA256: 48e83dbbf8e191f187837b29b62e37e72b74ae675d57507355adddbb2f050008
+Filename: debs/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64e.deb
+Size: 112376
+MD5sum: 77342c78ca70e1ced4f41f49ae93374f
+SHA1: f4d77d8d81ca2e32f919682b5c70d5879f2dce85
+SHA256: 081c82c3075a596df24260ca50d55d817fa5c1621337d2ebd010d563b63c3d3a
 Section: Tweaks
 Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
  主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。

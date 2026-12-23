@@ -351,6 +351,22 @@ Author: IArrays <support@iarrays.com>
 Name: libiarrays (Rootless)
 Sponsor: IArrays
 
+Package: com.icraze.boringsslcertfix
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate
+Filename: debs/com.icraze.boringsslcertfix_1.1_iphoneos-arm64e.deb
+Size: 3112
+MD5sum: da82af85981f3228961b1784f835bc75
+SHA1: 094fce319ce36a73a3abd41557b6e4dab952cd31
+SHA256: aa6edfafaab78968dc0227ac38121414e2adf4ab31761d28c50118df9176523c
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
 Package: com.icraze.swipeselection
 Version: 2.0
 Architecture: iphoneos-arm64

@@ -145,6 +145,17 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "0.6.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增互动1：点树顶星星，星星弹一下，立刻绽放一朵烟花，有时是圣诞老人；\n\n- 新增互动2：点树上的图标，图标轻轻弹跳，溅出一圈金色闪粉；\n\n- 新增互动3：用力摇一摇，飘雪瞬间变大，几秒后慢慢恢复；\n\n- 新增支持 A9~A11 设备（如 iPhone 7/8/X）。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "0.6.0",
           "useBoldText": true,
           "useBottomMargin": false

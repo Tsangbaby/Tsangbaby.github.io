@@ -352,20 +352,36 @@ Name: libiarrays (Rootless)
 Sponsor: IArrays
 
 Package: com.icraze.boringsslcertfix
-Version: 1.1
+Version: 1.2
 Architecture: iphoneos-arm64e
 Maintainer: iCraze
 Installed-Size: 136
-Depends: mobilesubstrate
-Filename: debs/com.icraze.boringsslcertfix_1.1_iphoneos-arm64e.deb
-Size: 3112
-MD5sum: da82af85981f3228961b1784f835bc75
-SHA1: 094fce319ce36a73a3abd41557b6e4dab952cd31
-SHA256: aa6edfafaab78968dc0227ac38121414e2adf4ab31761d28c50118df9176523c
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e.deb
+Size: 3258
+MD5sum: 0e0a650d58c09ef6e2313cc9308dbe19
+SHA1: c3ee02ab8e6058dfa3f6c4711972f32f928b01e6
+SHA256: 23c8e6a8629c3a6a6266f0a4a1310002f7dbebc69b442eb572e97a919c9a86c7
 Section: Tweaks
 Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
 Author: iCraze
 Name: BoringSSLCertFix
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 3710
+MD5sum: b8f789544800f9e9674074e9749ae244
+SHA1: 3f3f7b1c1c093bc41cbe9257e9ba4989a14c628f
+SHA256: 64160be24fa7b417458035eb3563625370df86245c45132afab029bdd082a275
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
 
 Package: com.icraze.swipeselection
 Version: 2.0

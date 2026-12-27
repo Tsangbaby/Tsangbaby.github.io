@@ -810,52 +810,16 @@ Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 Name: CopyLite
 
 Package: com.tsangbaby.galaxy
-Version: 1.2.3
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Installed-Size: 3228
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_1.2.3_iphoneos-arm64e.deb
-Size: 803364
-MD5sum: 7b7cc88c8b0b3e12cad8e44f6f2c1673
-SHA1: fc3e027cfa1463aee18e49005125b4fcdc5a11e6
-SHA256: 259dbda4eee8b43a9da7406f2003c15d4e98a3f4bd3101d97a9b493496360973
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 1.2.3
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 3228
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_1.2.3_iphoneos-arm64.deb
-Size: 803370
-MD5sum: f5a19594391c9e1c57f77233d3a3b862
-SHA1: 90e2f4025f7d593b7db54ab5fb282b0f53433435
-SHA256: 3298c2439415f9d5924c1968bcf844c6a4978cd8c382a4e4f88f9efa1caeb68b
-Section: Tweaks
-Description: Independent circular app launcher for iOS 15 and later.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Name: Galaxy
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-
-Package: com.tsangbaby.galaxy
-Version: 1.2.5
+Version: 1.2.7
 Architecture: iphoneos-arm64
 Maintainer: Tsangbaby
 Installed-Size: 3276
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_1.2.5_iphoneos-arm64.deb
+Filename: debs/com.tsangbaby.galaxy_1.2.7_iphoneos-arm64.deb
 Size: 808046
-MD5sum: 4140164284bf5e7ebe910f00038485a7
-SHA1: 88f7bdfae226f3a699e3b095d0db9acd618bef4e
-SHA256: 53d02a43305d4e5fcef69204a692f37246bfe8fc93b1545c65cd458de7c46671
+MD5sum: 7803ea1a953edb6709be5fbd67e5f3d7
+SHA1: 4ffc4742a630714470a7d91faaaeaf25b87f7500
+SHA256: fc8207435709d70ef119fbc80f3b0ca0ec74652712b6757f24ba174671db2e9d
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -864,16 +828,16 @@ Name: Galaxy
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
-Version: 1.2.5
+Version: 1.2.7
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Installed-Size: 3276
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy_1.2.5_iphoneos-arm64e.deb
-Size: 807578
-MD5sum: ad9a7c9933a9d2ff6222f546006a1f9d
-SHA1: bce09314dfa62bf78cd9f39c3a27da3c82115fb2
-SHA256: c1e0ebea5ce170533af269c24a8bc6d5834b6be099406a89fbf1a06a73c6dcd5
+Filename: debs/com.tsangbaby.galaxy_1.2.7_iphoneos-arm64e.deb
+Size: 807576
+MD5sum: 1d8ec971922a676bb456b35c60a11c0a
+SHA1: a9670388d6cb87281a052da74151c03bfaaa8758
+SHA256: ad4af6155e441ebe4528f690140d4d5a61db82fd4ead49ead2843486cbf6348c
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -912,60 +876,6 @@ Section: Tweaks
 Description: AppLecard默认值恢复工具,无限安全模式安装恢复。
 Author: Crassna
 Name: AppLecard Special
-
-Package: com.tsangbaby.merrychristmas
-Version: 0.3.0
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.tsangbaby.merrychristmas_0.3.0_iphoneos-arm64e.deb
-Size: 88892
-MD5sum: 81842acfd25822791c63fce7bb60ac6d
-SHA1: dcbe669ffb8a697e0c6954b7e3711360cc328771
-SHA256: cf6fea293cb49b766cbb489cd46e403e13c98da9149913410cd850e6057f22a1
-Section: Tweaks
-Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
- 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
-Name: MerryChristmas
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
-
-Package: com.tsangbaby.merrychristmas
-Version: 0.6.0
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64.deb
-Size: 175608
-MD5sum: 2a0b602a8493ed762acb59d5fdce564f
-SHA1: 83c2302017551e4be4169ab8bb2a816a21b30f07
-SHA256: 5a5272fb57c9975cb1805a458a401dc8cd371afe820f2044f1d00dcd7c1cf939
-Section: Tweaks
-Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
- 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
-Name: MerryChristmas
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
-
-Package: com.tsangbaby.merrychristmas
-Version: 0.6.0
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64e.deb
-Size: 112376
-MD5sum: 77342c78ca70e1ced4f41f49ae93374f
-SHA1: f4d77d8d81ca2e32f919682b5c70d5879f2dce85
-SHA256: 081c82c3075a596df24260ca50d55d817fa5c1621337d2ebd010d563b63c3d3a
-Section: Tweaks
-Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
- 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
-Name: MerryChristmas
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
 
 Package: com.tsangbaby.merrychristmas
 Version: 0.6.2
@@ -1357,16 +1267,16 @@ Icon: https://tsangbaby.github.io/Icon/StoreID.png
 Name: StoreID
 
 Package: com.tsangbaby.swifgramnoupdate
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 168
+Installed-Size: 184
 Depends: mobilesubstrate
-Filename: debs/com.tsangbaby.swifgramnoupdate_1.0.1_iphoneos-arm64e.deb
-Size: 3996
-MD5sum: 0b5918d87dbcd5ce530cb6d24f23cd5b
-SHA1: 938eba80b0608ac5c3204635de8241a33dfb70eb
-SHA256: 78d786e793ffdd771ad23e40b1dd22ba2a06fbbcceacbbc7e3da75861214108f
+Filename: debs/com.tsangbaby.swifgramnoupdate_1.0.2_iphoneos-arm64e.deb
+Size: 4768
+MD5sum: 311521c10fc7d430e191e848fc8d6f40
+SHA1: 2880cd05325beb90057b70277754966435ccccba
+SHA256: 0b56b98d3b35ca4ab6f9df282431afb10c6ce8b0e1897ce016fd61bedbb4c24a
 Section: Tweaks
 Description: Remove the "Update Swiftgram" announcement card from the Swiftgram chat list (tested target: Swiftgram 12.2.3)
 Author: Tsangbaby

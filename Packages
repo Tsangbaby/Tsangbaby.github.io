@@ -809,6 +809,25 @@ Author: Tsangbaby
 Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 Name: CopyLite
 
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 772
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: debs/com.tsangbaby.dragenablerx_1.0.3_iphoneos-arm64e.deb
+Size: 168092
+MD5sum: d1aef43678d2c11c5822247dbe20ea9f
+SHA1: d8b767493f66fdb00094b4897a5812af284c0c79
+SHA256: 6d82fee10be5692d0e556d88cd04913e55d05f32061399db84f49b241e5844c9
+Section: Tweaks
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Author: Tsangbaby
+Name: DragEnablerX
+
 Package: com.tsangbaby.galaxy
 Version: 1.2.7
 Architecture: iphoneos-arm64

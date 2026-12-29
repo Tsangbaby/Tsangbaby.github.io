@@ -1,7 +1,7 @@
 {
   "class": "DepictionTabView",
   "headerImage": "https://tsangbaby.github.io/image/dragenablerx.png",
-  "tintColor": "#276CEE",
+  "tintColor": "#2100CA",
   "minVersion": "0.3",
   "tabs": [
     {
@@ -19,15 +19,15 @@
           "itemSize": "{160, 346.67}",
           "screenshots": [
             {
-              "accessibilityText": "设置页",
+              "accessibilityText": "图 1",
               "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/1.png"
             },
             {
-              "accessibilityText": "拖进聊天",
+              "accessibilityText": "图 2",
               "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/2.png"
             },
             {
-              "accessibilityText": "拖到输入栏",
+              "accessibilityText": "图 3",
               "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/3.png"
             }
           ]
@@ -74,7 +74,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **拖入聊天**：图片、文字和链接、视频（视频仅微信）\n- **从聊天拖出**：文字气泡、表情、文件\n- **全屏拖出**：原图、视频\n- 同一 App 内拖动时只能放在输入栏，避免误发\n- 拖动开始、进入输入栏时有轻微触感反馈，可关闭",
+          "markdown": "- **拖入聊天**：图片、文字和链接、视频（视频仅微信）\n- **从聊天拖出**：文字气泡、表情、文件\n- **全屏拖出**：原图、视频\n- 长按与系统相册一致：内容浮起并弹出菜单，手指一动即开始拖动\n- 同一 App 内拖动只能放在输入栏，避免误发\n- 拖动时轻微触感反馈，可关闭",
           "useRawFormat": false
         },
         {
@@ -93,7 +93,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "设置 → DragEnablerX：总开关、触感反馈，以及按功能和按 App 单独开关。改完设置无需注销，重启微信和 QQ 即可生效。",
+          "markdown": "设置 → DragEnablerX：总开关、触感反馈，按功能和按 App 单独开关；高级选项里可调「拖动触发」时长（跟随系统 / 快 / 中 / 慢），并可当场按住试试。支持中文和英文。",
           "useRawFormat": false
         },
         {
@@ -120,7 +120,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.0.3"
+          "text": "1.0.7"
         },
         {
           "class": "DepictionTableTextView",
@@ -150,13 +150,57 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.0.7",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 设置页卡片标题改为常规字重，与「启用」「触感反馈」一致。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.6",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 「拖动触发」移入新的「高级选项」，卡片右侧直接显示当前档位。\n\n- 设置页、拖放提示和 QQ 发送确认支持英文（系统语言非中文时显示）。\n\n- 内部结构整理，适配新版本更快。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.5",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 长按聊天气泡与系统相册一致：按住后内容浮起并同时弹出菜单，手指一动就收起菜单、开始拖动；不动直接松手，菜单保留。\n\n- 新增「拖动触发」：跟随系统 / 快 / 中 / 慢，可在设置里按住试试；聊天气泡与全屏图片、视频都按所选时长拿起。\n\n- 「适用 App」改为可折叠卡片，摘要显示已启用的 App。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.4",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 设置页全新设计：动画头图、可展开的功能卡片，卡片内带拖放演示。\n\n- 微信、QQ 显示真实 App 图标；字号跟随系统；支持减弱动态效果、大字号与深色模式。\n\n- 总开关关闭时其余选项变灰；重启 App 前先确认。\n\n- 修复微信视频拖到 QQ 无法发送。\n\n- 微信多文件拖入保持原顺序，同名文件保留原名。\n\n- 优化 QQ 文件与表情处理，降低耗电与内存占用。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.0.3",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 设置页切换开关不再整页闪烁\n- 「重启微信和 QQ」改为红色",
+          "markdown": "- 设置页切换开关不再整页闪烁。\n\n- 「重启微信和 QQ」改为红色。",
           "useRawFormat": false
         },
         {
@@ -167,7 +211,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 设置页顶栏与系统一致：顶部透明，上滑后变为毛玻璃\n- 开关和选项加上过渡动画",
+          "markdown": "- 设置页顶栏与系统一致：顶部透明，上滑后变为毛玻璃。\n\n- 开关和选项加上过渡动画。",
           "useRawFormat": false
         },
         {
@@ -178,7 +222,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 设置页导航栏、开关和功能选项样式优化",
+          "markdown": "- 设置页导航栏、开关和功能选项样式优化。",
           "useRawFormat": false
         },
         {
@@ -189,7 +233,183 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 更名为 DragEnablerX，自动替换旧版 DragEnabler，原有设置保留\n- 新图标，设置页重新设计\n- 拖动时轻微触感反馈，可在设置里关闭",
+          "markdown": "- 新图标，设置页重新设计。\n\n- 拖动开始、拖到输入栏时轻微触感反馈，可在设置里关闭。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.6",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修正 PanoramicView「从拖放分享」开关识别：关闭时拖到输入栏发送，开启时拖到顶部胶囊发送。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.5",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修正 RootHide 下读不到 PanoramicView 设置。\n\n- 胶囊文案显示聊天名，群名去掉人数。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.4",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 顶部胶囊重新设计：紧凑毛玻璃胶囊加纸飞机图标，拖进时填色放大。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 兼容 PanoramicView「从拖放分享」：开启时拖到导航栏下方的胶囊才发送。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 从聊天或全屏拖出的内容，只有松手在输入栏上才发送，其他位置弹回，不再误发。\n\n- 长按后手指轻微晃动不算拖动，松手照常弹出原菜单。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复 QQ 静态自定义表情拖回 QQ 被当成图片发送。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增：长按聊天里的文件消息拖出原文件（原文件名、原后缀）。\n\n- 微信、QQ 支持从文件 App 等处拖文件进聊天发送，发送前确认。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.5.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增：长按聊天表情拖出，动图保持 GIF；拖回微信 / QQ 按表情发送。\n\n- 修复长按不拖、直接松手不弹菜单。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.4.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增：长按聊天文字气泡拿起整条文字，拖到其他 App 或输入框（含 QQ 引用回复）。\n\n- 长按不拖、直接松手，原菜单照常弹出。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.3.4",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复微信全屏视频第一次长按弹出菜单。\n\n- 视频和文件拖进微信聊天，走微信自带的发送确认。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.3.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复每次进入后第一次长按视频仍弹菜单。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.3.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复微信新进全屏视频时第一次长按弹菜单。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.3.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复微信全屏视频拖不起来、QQ 全屏视频拖出变成封面图。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增：全屏播放视频时长按拖出视频文件。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.2.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增：全屏看大图时长按拖出原图。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- iOS 15+ 重写，支持 RootHide 与 Rootless。\n\n- 微信 / QQ 聊天页接收拖入：图片弹出发送确认，文字和链接填入输入框。\n\n- 设置页可一键重启微信 / QQ。",
           "useRawFormat": false
         }
       ]

@@ -1397,6 +1397,25 @@ Depiction: https://apt.htv123.com/view/185
 Name: No Apple MobileRepair(RootHide)
 Sileodepiction: https://apt.htv123.com/sileo/185
 
+Package: cz.kolbi.appenumguard
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: Kolbicz
+Installed-Size: 72
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Filename: debs/AppEnumGuard_1.2_roothide_iphoneos-arm64e.deb
+Size: 3454
+MD5sum: d4c47d024f6d15e94a7f2a3391ef35bb
+SHA1: eade2a1f5439ca34b59b54eaf32c48c81b6e3ef5
+SHA256: 677d5c336a3d5ffab42c475677af85b53531133745d1e4345586aa9fef0c17e8
+Section: Tweaks
+Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
+Author: Kolbicz
+Name: AppEnumGuard
+
 Package: dev.traurige.batterybuddy
 Version: 1.3.5
 Architecture: iphoneos-arm64

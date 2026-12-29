@@ -1582,3 +1582,44 @@ Icon: https://img.chariz.cloud/icon/cephei/icon@3x.png
 Name: Cephei Tweak Support
 Support: https://hashbang.productions/support/
 
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 1016
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: debs/com.tsangbaby.dragenablerx_1.0.7_iphoneos-arm64e.deb
+Size: 329488
+MD5sum: 5e766b05b69a4304092990e575e18e42
+SHA1: 6c9704cd6d0d644a287bc8f300f2a04a78cac28d
+SHA256: c505eadba5acce06363461232ff8551b86b4778cf2a1fd50971026c191579d53
+Section: Tweaks
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Author: Tsangbaby
+Name: DragEnablerX
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 1048
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: debs/com.tsangbaby.dragenablerx_1.0.7_iphoneos-arm64.deb
+Size: 330934
+MD5sum: 7159e385f03ef0a82a96478b62796ece
+SHA1: be4a574916c67778e268b973be1a7919b1ac04a3
+SHA256: 80f7218ae9b045c6ef22e2c206bbeb4c2f44d06555a39716afbd8937999a9f1d
+Section: Tweaks
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Author: Tsangbaby
+Name: DragEnablerX
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json

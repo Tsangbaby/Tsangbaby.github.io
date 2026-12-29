@@ -74,7 +74,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **拖入聊天**：图片、文字和链接、视频（视频仅微信）\n- **从聊天拖出**：文字气泡、表情、文件\n- **全屏拖出**：原图、视频\n- 长按与系统相册一致：内容浮起并弹出菜单，手指一动即开始拖动\n- 同一 App 内拖动只能放在输入栏，避免误发\n- 拖动时轻微触感反馈，可关闭",
+          "markdown": "- **拖入聊天**：图片、文字和链接、视频（视频仅微信）\n- **从聊天拖出**：文字气泡、表情、文件（多个文件可叠在一起拖）\n- **全屏拖出**：原图、视频\n- 拖动预览为圆角，与系统相册、文件一致\n- 长按与系统相册一致：内容浮起并弹出菜单，手指一动即开始拖动\n- 同一 App 内拖动只能放在输入栏，避免误发\n- 拖动时轻微触感反馈，可关闭",
           "useRawFormat": false
         },
         {
@@ -120,7 +120,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.0.8"
+          "text": "1.0.9"
         },
         {
           "class": "DepictionTableTextView",
@@ -148,6 +148,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.9",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 文件支持多个一起拖：拖动一个文件时，用另一根手指点聊天里的其他文件，即可叠成一摞一起拖走（微信、QQ）。\n- 拖动预览改为圆角，与系统相册、文件一致；全屏图片和视频拖动时显示圆角缩略图。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.8",

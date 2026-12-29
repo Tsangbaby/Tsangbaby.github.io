@@ -1564,43 +1564,43 @@ Name: Cephei Tweak Support
 Support: https://hashbang.productions/support/
 
 Package: com.tsangbaby.dragenablerx
-Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: Tsangbaby
-Installed-Size: 1064
+Name: DragEnablerX
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
 Replaces: com.tsangbaby.dragenabler
 Provides: com.tsangbaby.dragenabler
-Filename: debs/com.tsangbaby.dragenablerx_1.0.8_iphoneos-arm64e.deb
-Size: 335684
-MD5sum: 6c47d7322f61aa3391059f3e01fccc0c
-SHA1: b72f03d65aaad0a7e3455736373ac23b4d467442
-SHA256: 4bcb9fc7d14f043f1db0e13c4fbf9c5c3b7ea81dc88d8412c861ea5558bbca5f
-Section: Tweaks
-Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Maintainer: Tsangbaby
 Author: Tsangbaby
-Name: DragEnablerX
+Section: Tweaks
 Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Installed-Size: 1084
+Filename: debs/com.tsangbaby.dragenablerx_1.0.9_iphoneos-arm64e.deb
+Size: 342360
+MD5sum: c20f1813a26b12da089427fc6e60fe8e
+SHA1: 0ee86e763dcf1a4b3fd7fc9b8ef50daec0f0f5e5
+SHA256: 8b437a40f5febdea0b5b3ebf11c31cafbf55abcd4d44af11d38bc158f70216d5
 
 Package: com.tsangbaby.dragenablerx
-Version: 1.0.8
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 1064
+Name: DragEnablerX
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
 Replaces: com.tsangbaby.dragenabler
 Provides: com.tsangbaby.dragenabler
-Filename: debs/com.tsangbaby.dragenablerx_1.0.8_iphoneos-arm64.deb
-Size: 336288
-MD5sum: 051e5acb464908c3a75222de5d38b3bc
-SHA1: 4f55ece10649f20af5950c03fcb582749bc5087e
-SHA256: c617625fc4ccba83fde982b1f9d2dcd56ae4e698e839c40030640b4f5048e5e0
-Section: Tweaks
-Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Maintainer: Tsangbaby
 Author: Tsangbaby
-Name: DragEnablerX
+Section: Tweaks
 Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.0.9
+Installed-Size: 1084
+Filename: debs/com.tsangbaby.dragenablerx_1.0.9_iphoneos-arm64.deb
+Size: 343188
+MD5sum: b7e94a43255575093b9e25056fd4e8ec
+SHA1: a471af2e50c6cbde28812f2dd6f77113341fb2ab
+SHA256: 8ea7afc30d4a3b566ea2bcfe7da5c0281dfe76b16fcb1e1e6a121efd5cf48483

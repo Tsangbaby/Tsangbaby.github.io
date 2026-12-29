@@ -1,7 +1,7 @@
 {
   "class": "DepictionTabView",
   "headerImage": "https://tsangbaby.github.io/image/dragenablerx.png",
-  "tintColor": "#2100CA",
+  "tintColor": "#276CEE",
   "minVersion": "0.3",
   "tabs": [
     {
@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "This winter, your Home Screen glows.",
+          "markdown": "按住，拖走。微信和 QQ 也能像系统相册一样拖放。",
           "useRawFormat": true
         },
         {
@@ -19,15 +19,15 @@
           "itemSize": "{160, 346.67}",
           "screenshots": [
             {
-              "accessibilityText": "图 1",
+              "accessibilityText": "设置页",
               "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/1.png"
             },
             {
-              "accessibilityText": "图 2",
+              "accessibilityText": "拖进聊天",
               "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/2.png"
             },
             {
-              "accessibilityText": "图 3",
+              "accessibilityText": "拖到输入栏",
               "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/3.png"
             }
           ]
@@ -55,7 +55,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "主屏上的 App 图标飞起，拼成一棵会缓缓自转的 3D 圣诞树。树顶星光闪耀，彩灯明灭，闪粉随树旋转，雪花飘落，夜空偶有烟花。当前页、Dock 与其他页面的 App 都会加入，停止后一切原样复位。",
+          "markdown": "让微信 / QQ 支持系统级拖放：聊天里的文字、表情、文件可以直接拖到其他 App；相册、Safari、文件里的图片、文字、视频也能拖进聊天发送；全屏查看图片和视频时，长按即可拖出原图或视频。",
           "useRawFormat": false
         },
         {
@@ -64,7 +64,7 @@
         },
         {
           "class": "DepictionHeaderView",
-          "title": "使用方法",
+          "title": "功能",
           "useBoldText": true,
           "useBottomMargin": false
         },
@@ -74,7 +74,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 主屏空白处**双指长按**：点亮圣诞树\n- 播放中**单击**任意处：停止并复位\n- 播放中**长按**：打开设置面板",
+          "markdown": "- **拖入聊天**：图片、文字和链接、视频（视频仅微信）\n- **从聊天拖出**：文字气泡、表情、文件\n- **全屏拖出**：原图、视频\n- 同一 App 内拖动时只能放在输入栏，避免误发\n- 拖动开始、进入输入栏时有轻微触感反馈，可关闭",
           "useRawFormat": false
         },
         {
@@ -93,7 +93,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "图标数量、自转速度、彩灯多少，以及飘雪、烟花、壁纸压暗开关，全部即时生效，无需注销。",
+          "markdown": "设置 → DragEnablerX：总开关、触感反馈，以及按功能和按 App 单独开关。改完设置无需注销，重启微信和 QQ 即可生效。",
           "useRawFormat": false
         },
         {
@@ -120,7 +120,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.0.7"
+          "text": "1.0.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -135,7 +135,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "越狱环境",
-          "text": "RootHide"
+          "text": "RootHide / Rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "适配 App",
+          "text": "微信 8.0.81 · QQ 9.3.95"
         }
       ]
     },
@@ -145,46 +150,46 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.7",
+          "title": "1.0.3",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 新增互动1：点树顶星星，星星弹一下，立刻绽放一朵烟花，有时是圣诞老人；\n\n- 新增互动2：点树上的图标，图标轻轻弹跳，溅出一圈金色闪粉；\n\n- 新增互动3：用力摇一摇，飘雪瞬间变大，几秒后慢慢恢复；\n\n- 新增支持 A9~A11 设备（如 iPhone 7/8/X）。",
+          "markdown": "- 设置页切换开关不再整页闪烁\n- 「重启微信和 QQ」改为红色",
           "useRawFormat": false
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.6",
+          "title": "1.0.2",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 优化细节。",
+          "markdown": "- 设置页顶栏与系统一致：顶部透明，上滑后变为毛玻璃\n- 开关和选项加上过渡动画",
           "useRawFormat": false
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.5",
+          "title": "1.0.1",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 修复已知问题。",
+          "markdown": "- 设置页导航栏、开关和功能选项样式优化",
           "useRawFormat": false
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.4",
+          "title": "1.0.0",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 初版发布。",
+          "markdown": "- 更名为 DragEnablerX，自动替换旧版 DragEnabler，原有设置保留\n- 新图标，设置页重新设计\n- 拖动时轻微触感反馈，可在设置里关闭",
           "useRawFormat": false
         }
       ]

@@ -1576,13 +1576,13 @@ Section: Tweaks
 Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
 Architecture: iphoneos-arm64e
-Version: 1.0.9
-Installed-Size: 1084
-Filename: debs/com.tsangbaby.dragenablerx_1.0.9_iphoneos-arm64e.deb
-Size: 342360
-MD5sum: c20f1813a26b12da089427fc6e60fe8e
-SHA1: 0ee86e763dcf1a4b3fd7fc9b8ef50daec0f0f5e5
-SHA256: 8b437a40f5febdea0b5b3ebf11c31cafbf55abcd4d44af11d38bc158f70216d5
+Version: 1.1.0
+Installed-Size: 1256
+Filename: debs/com.tsangbaby.dragenablerx_1.1.0_iphoneos-arm64e.deb
+Size: 386784
+MD5sum: d1dce6ef8e56a729de4d6dcfdce875af
+SHA1: 7a35478b2056e55fb6349b6734e4b879d7eb3937
+SHA256: 9e98d4bb1991fa6cd711c7a9f956e44bc35aa87b6e2134c01826cb597f1eec3c
 
 Package: com.tsangbaby.dragenablerx
 Name: DragEnablerX
@@ -1597,10 +1597,11 @@ Section: Tweaks
 Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
 Architecture: iphoneos-arm64
-Version: 1.0.9
-Installed-Size: 1084
-Filename: debs/com.tsangbaby.dragenablerx_1.0.9_iphoneos-arm64.deb
-Size: 343188
-MD5sum: b7e94a43255575093b9e25056fd4e8ec
-SHA1: a471af2e50c6cbde28812f2dd6f77113341fb2ab
-SHA256: 8ea7afc30d4a3b566ea2bcfe7da5c0281dfe76b16fcb1e1e6a121efd5cf48483
+Version: 1.1.0
+Installed-Size: 1256
+Filename: debs/com.tsangbaby.dragenablerx_1.1.0_iphoneos-arm64.deb
+Size: 387072
+MD5sum: d09e9f15824aaeba9d76606a987e3dab
+SHA1: 7ab9a9d13354f57ea4647005c35ff964f40daacf
+SHA256: 4dd307560840fdb40718f52e4123456285890da2bcf18d4a3c2bf8160221035f
+

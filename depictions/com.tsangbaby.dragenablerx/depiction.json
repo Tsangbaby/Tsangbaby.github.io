@@ -74,7 +74,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **拖入聊天**：图片、文字和链接、视频（视频仅微信）\n- **从聊天拖出**：文字气泡、表情、文件（多个文件可叠在一起拖）\n- **全屏拖出**：原图、视频\n- 拖动预览为圆角，与系统相册、文件一致\n- 长按与系统相册一致：内容浮起并弹出菜单，手指一动即开始拖动\n- 同一 App 内拖动只能放在输入栏，避免误发\n- 拖动时轻微触感反馈，可关闭",
+          "markdown": "- **拖入聊天**：图片、文字和链接、视频（视频仅微信）\n- **从聊天拖出**：文字气泡、表情、文件（多个文件可叠在一起拖）\n- **全屏拖出**：原图、视频\n- 拖动预览为圆角，与系统相册、文件一致\n- 长按与系统相册一致：内容浮起并弹出菜单，手指一动即开始拖动\n- 同一 App 内拖动只能放在输入栏，避免误发\n- 拖动时轻微触感反馈，可关闭\n- **通用模式**：为其他 App 开启系统拖放（全屏图片和视频、文本框文字、拖入输入框）；抖音、Telegram 的文字气泡可长按拖出。并非所有 App 都适用",
           "useRawFormat": false
         },
         {
@@ -120,7 +120,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.0.9"
+          "text": "1.1.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -148,6 +148,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增「通用模式」：可为其他 App 开启系统拖放，支持全屏图片和视频拖出、文本框文字拖放、拖入输入框，跟随各项开关。\n- 新增「规则适配」：抖音、Telegram 的聊天文字气泡可长按拖出；长按不拖时照常弹出 App 自己的菜单。\n- 新增「采集视图信息」（默认关）：在所选 App 里按住约 1 秒导出视图信息，方便后续适配更多 App。\n- 「适用 App」改名「深度适配」；「重启微信和 QQ」改为「重启相关 App」，会同时关闭通用模式里选的 App。\n- 优化部分细节和代码。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.9",

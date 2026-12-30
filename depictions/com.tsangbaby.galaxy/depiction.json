@@ -70,6 +70,17 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.3.5",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 全新设置界面：顶部实时预览，功能卡片内置演示动画；\n\n- 更换新图标，卡片与开关圆角细节优化。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.2.0",
           "useBoldText": true,
           "useBottomMargin": false

@@ -120,7 +120,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.1.0"
+          "text": "1.1.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -148,6 +148,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复微信长按不拖时不弹菜单。\n- 修复微信冷启动后拖动气泡偶尔导致整个界面卡住、无法滑动和拖动。\n- 优化部分细节和代码。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.1.0",

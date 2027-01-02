@@ -1,0 +1,142 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "https://tsangbaby.github.io/image/lucent.png",
+  "tintColor": "#4A5CE0",
+  "minVersion": "0.3",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 6,
+          "itemSize": "{160, 346.67}",
+          "screenshots": [
+            {
+              "accessibilityText": "图 1",
+              "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.lucent/1.png"
+            },
+            {
+              "accessibilityText": "图 2",
+              "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.lucent/2.png"
+            },
+            {
+              "accessibilityText": "图 3",
+              "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.lucent/3.png"
+            },
+            {
+              "accessibilityText": "图 4",
+              "url": "https://Tsangbaby.github.io/depictions/com.tsangbaby.lucent/4.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "简介",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "给 iPhone 打开 iPad 样式的悬浮 Dock，并换上液态玻璃外观。",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "功能",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 悬浮 Dock：最近使用、App 资源库、App 内上滑呼出\n- 液态玻璃：实时模糊、柔光与渐变亮边\n- 可选陀螺仪高光，模糊、着色、圆角均可调",
+          "useRawFormat": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "详情",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.6.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "开发者",
+          "text": "Tsangbaby"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 15 – 17"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "RootHide"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "悬浮 Dock 思路致谢 nahtedetihw/FloatingDockXVI。",
+          "useRawFormat": false
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 初版发布。",
+          "useRawFormat": false
+        }
+      ]
+    }
+  ]
+}

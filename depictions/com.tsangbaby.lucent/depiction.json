@@ -109,15 +109,6 @@
           "class": "DepictionTableTextView",
           "title": "越狱环境",
           "text": "RootHide"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "悬浮 Dock 思路致谢 nahtedetihw/FloatingDockXVI。",
-          "useRawFormat": false
         }
       ]
     },

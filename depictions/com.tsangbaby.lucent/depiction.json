@@ -47,7 +47,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "给 iPhone 打开 iPad 样式的悬浮 Dock，并换上液态玻璃外观。",
+          "markdown": "给 iPhone 打开 iPad 样式的悬浮 Dock，并为 Dock、文件夹和通知换上液态玻璃外观。",
           "useRawFormat": false
         },
         {
@@ -66,7 +66,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 悬浮 Dock：最近使用、App 资源库、App 内上滑呼出\n- 液态玻璃：实时模糊、柔光与渐变亮边\n- 可选陀螺仪高光，模糊、着色、圆角均可调",
+          "markdown": "- 悬浮 Dock：显示最近使用，App 内上滑呼出\n- 文件夹：玻璃图标和背景，可调布局与标题\n- 通知：弹出横幅、锁屏与通知中心玻璃\n- 玻璃参数可调，可选陀螺仪高光",
           "useRawFormat": false
         },
         {

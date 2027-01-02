@@ -1604,3 +1604,45 @@ Size: 387874
 MD5sum: 68a8ffdae6b273cbe32a852ddf6b4fa3
 SHA1: 515080c21ceb5dae656e0da670c92ceb5a1e4cb7
 SHA256: 5aa21e47665bbe6febf5d9d29578128055404411ca445bf66bba79a6fd439c4a
+
+Package: com.tsangbaby.lucent
+Name: Lucent
+Version: 0.6.0
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide）。
+ - 打开 iPad 样式悬浮 Dock，可选最近使用 / App 资源库 / App 内呼出
+ - 背景换成实时模糊玻璃：提饱和、浅白着色、上下柔光、对角渐变亮边
+ - 可选陀螺仪高光，设置里可调模糊、着色、亮边、圆角
+ - 悬浮 Dock 思路致谢 nahtedetihw/FloatingDockXVI
+Filename: debs/com.tsangbaby.lucent_0.6.0_iphoneos-arm64e.deb
+Size: 80116
+MD5sum: 1d978d539cd94404d3e0727ebfbc6546
+SHA1: e6ceabbd68a960f10712c79ecc767415bd0efdd5
+SHA256: a4605ffee922dee1ae1809b94b5ce8237de7d057408caf3135a38b1de454f68d
+
+Package: com.tsangbaby.lucent
+Name: Lucent
+Version: 0.6.0
+Section: Tweaks
+Architecture: iphoneos-arm64
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Lucent.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.lucent/depiction.json
+Description: iPhone 悬浮 Dock + 液态玻璃外观，适配 iOS 15–17（RootHide）。
+ - 打开 iPad 样式悬浮 Dock，可选最近使用 / App 资源库 / App 内呼出
+ - 背景换成实时模糊玻璃：提饱和、浅白着色、上下柔光、对角渐变亮边
+ - 可选陀螺仪高光，设置里可调模糊、着色、亮边、圆角
+ - 悬浮 Dock 思路致谢 nahtedetihw/FloatingDockXVI
+Filename: debs/com.tsangbaby.lucent_0.6.0_iphoneos-arm64.deb
+Size: 80008
+MD5sum: 6fb24a592db1060142b55ee12d968fb3
+SHA1: 2af50c9ae306f4d6b02005122d42d8f0bc5786a4
+SHA256: 4b1e1292996b3778959ee182117e8fd64b5154327d0e7f3520473bda86c4253c

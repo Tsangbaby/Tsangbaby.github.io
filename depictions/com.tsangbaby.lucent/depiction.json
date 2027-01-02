@@ -93,7 +93,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.6.0"
+          "text": "0.6.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -116,6 +116,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 优化代码。",
+          "useRawFormat": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.6.0",
